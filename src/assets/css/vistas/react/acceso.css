@@ -1,0 +1,140 @@
+/* Login */
+.acceso-contenedor {
+    max-width: 450px;
+    width: 100%;
+}
+
+.acceso-tarjeta {
+    padding: 2.5rem;
+}
+
+.auth-header {
+    text-align: center;
+    margin-bottom: 2.5rem;
+}
+
+.auth-header h1 {
+    font-size: 2.2rem;
+    margin-bottom: 0.5rem;
+}
+
+.auth-header p {
+    color: var(--text-muted);
+    font-weight: 500;
+}
+
+.auth-icon-wrapper {
+    width: 70px;
+    height: 70px;
+    margin: 0 auto 1.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: rgba(57, 169, 0, 0.1);
+}
+
+.auth-icon-wrapper i {
+    font-size: 2rem;
+    color: #39a900;
+}
+
+.acceso-enviar {
+    margin-bottom: 0.5rem;
+}
+
+/* Cambio obligatorio de contraseña */
+.cambio-clave {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 2rem;
+    padding: 2rem;
+}
+
+.cambio-clave__tarjeta {
+    max-width: 450px;
+    width: 100%;
+    padding: 2rem;
+    border-top: 4px solid var(--primary-color);
+}
+
+.cambio-clave__cabecera {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.cambio-clave__cabecera > i {
+    font-size: 3rem;
+    color: var(--primary-color);
+    margin-bottom: 1rem;
+}
+
+.cambio-clave__cabecera p {
+    color: var(--text-muted);
+    font-size: 0.95rem;
+}
+
+.cambio-clave__enviar {
+    width: 100%;
+    margin-top: 2rem;
+}
+
+.cambio-clave__salir {
+    width: 100%;
+    margin-top: 0.75rem;
+    justify-content: center;
+}
+
+.cambio-clave__guia {
+    max-width: 600px;
+    width: 100%;
+    padding: 2rem;
+}
+
+.cambio-clave__guia > h2 {
+    font-size: 1.2rem;
+    color: var(--primary-text-color);
+    border-bottom: 1px solid var(--glass-border);
+    padding-bottom: 10px;
+    margin-bottom: 1.5rem;
+}
+
+.cambio-clave__guia > p {
+    color: var(--text-main);
+    font-size: 0.95rem;
+    margin-bottom: 1.5rem;
+}
+
+.guia-pasos {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.guia-paso {
+    padding: 15px;
+    border-radius: 10px;
+    border-left: 4px solid var(--secondary-color);
+    background: rgba(255, 255, 255, 0.05);
+}
+
+.guia-paso--morado { border-left-color: #9b59b6; }
+
+.guia-paso h3 {
+    margin: 0 0 5px;
+    font-size: 1rem;
+}
+
+.guia-paso p,
+.guia-paso ul {
+    margin: 0;
+    font-size: 0.85rem;
+    color: var(--text-muted);
+}
+
+.guia-paso ul {
+    margin-top: 5px;
+    padding-left: 20px;
+}
