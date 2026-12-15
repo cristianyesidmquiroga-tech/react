@@ -1,0 +1,180 @@
+/* Piezas que el sistema original resolvía con estilos en línea o que solo necesita la versión en React */
+
+/* En Portería 2 el menú y el contenido eran hijos directos de <body>, que es flex */
+#root {
+    display: contents;
+}
+
+.solo-lectores {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+}
+
+.saltar-contenido {
+    position: absolute;
+    left: 1rem;
+    top: -100px;
+    z-index: 3000;
+    padding: 0.5rem 1rem;
+    border-radius: 10px;
+    background: var(--white);
+    color: var(--text-main);
+}
+
+.saltar-contenido:focus {
+    top: 1rem;
+}
+
+#particles-js {
+    position: fixed;
+    inset: 0;
+    z-index: -2;
+}
+
+:focus-visible {
+    outline: 3px solid var(--primary-color);
+    outline-offset: 2px;
+}
+
+/* Botones que en el original eran <div> clicables */
+.menu-toggle,
+.sidebar-close {
+    background: none;
+    border: 0;
+}
+
+.logo-header-group {
+    min-width: 0;
+    overflow: hidden;
+}
+
+.logo-header-group .page-title {
+    min-width: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.header-acciones {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-left: auto;
+    flex-shrink: 0;
+}
+
+.user-pill--enlace {
+    margin: 0;
+    text-decoration: none;
+    color: inherit;
+    transition: transform 0.2s;
+}
+
+.aviso-sistema {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 2rem;
+    padding: 1.5rem;
+    border-radius: 15px;
+    border: 1px solid;
+    border-left-width: 5px;
+}
+
+.aviso-sistema > i {
+    font-size: 2.5rem;
+}
+
+.aviso-sistema h2 {
+    margin: 0 0 5px;
+    font-size: 1.1rem;
+}
+
+.aviso-sistema p {
+    margin: 0;
+    color: var(--text-main);
+    font-size: 0.95rem;
+}
+
+.aviso-sistema--peligro {
+    background: rgba(231, 76, 60, 0.1);
+    border-color: rgba(231, 76, 60, 0.3);
+    border-left-color: #e74c3c;
+}
+
+.aviso-sistema--peligro > i,
+.aviso-sistema--peligro h2,
+.aviso-sistema--peligro a {
+    color: var(--danger-color);
+}
+
+.aviso-sistema--peligro a {
+    font-weight: 700;
+    text-decoration: underline;
+}
+
+.pie-sistema {
+    margin-top: auto;
+    padding: 40px 0;
+    text-align: center;
+    color: var(--glass-subtext);
+    font-size: 0.85rem;
+}
+
+/* ---------- Estilos que en Portería 2 iban en línea dentro de las plantillas ---------- */
+
+.texto-ayuda {
+    font-size: 0.8rem;
+    color: var(--text-muted);
+    margin: -0.5rem 0 1rem;
+}
+
+.campo-mensaje {
+    display: block;
+    margin: -1.1rem 0 1.2rem;
+    font-size: 0.8rem;
+    color: var(--text-muted);
+}
+
+.form-group .campo-mensaje {
+    margin: 0.35rem 0 0;
+}
+
+.campo-mensaje--error {
+    color: var(--danger-color);
+    font-weight: 600;
+}
+
+.floating-group .input-con-boton {
+    padding-right: 40px !important;
+}
+
+.error-alert {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 1.5rem;
+    padding: 1rem;
+    border-radius: 10px;
+    border: 1px solid #e74c3c;
+    background: rgba(231, 76, 60, 0.1);
+    color: var(--danger-color);
+}
+
+.error-alert--info {
+    border-color: #1565c0;
+    background: rgba(21, 101, 192, 0.08);
+    color: #1565c0;
+}
+
+[data-theme="dark"] .error-alert { color: #f4776f; }
+[data-theme="dark"] .error-alert--info { color: #8cc8ff; }
+
+.boton-bloque {
+    width: 100%;
+    margin-top: 2rem;
+}

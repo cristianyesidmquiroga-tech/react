@@ -3,4 +3,10 @@
 @import './assets/css/componentes.css';
 @import './assets/css/modal.css';
 @import './assets/css/control.css';
-@import './assets/css/vistas/react.css';
+@import './assets/css/vistas/react/base.css';
+@import './assets/css/vistas/react/acceso.css';
+@import './assets/css/vistas/react/perfil.css';
+@import './assets/css/vistas/react/ingresos.css';
+@import './assets/css/vistas/react/formacion.css';
+@import './assets/css/vistas/react/soporte.css';
+@import './assets/css/vistas/react/registro.css';
