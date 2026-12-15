@@ -1,6 +1,6 @@
 # Portería SENA - Frontend (React)
 
-[![CI](https://github.com/cristianyesidmquiroga-tech/react/actions/workflows/pruebas.yml/badge.svg?branch=main)](https://github.com/cristianyesidmquiroga-tech/react/actions/workflows/pruebas.yml)
+[![CI](https://github.com/cristianyesidmquiroga-tech/react/actions/workflows/pruebas.yml/badge.svg?event=pull_request)](https://github.com/cristianyesidmquiroga-tech/react/actions/workflows/pruebas.yml)
 
 <details>
 <summary><b>Read this in English</b></summary>
