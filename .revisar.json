@@ -1,0 +1,9 @@
+{
+  "ignorar": {
+    "raiz": [
+      { "ruta": "index.html", "motivo": "Vite toma index.html de la raiz del proyecto como punto de entrada" },
+      { "ruta": ".env.example", "motivo": "Vite lee los .env de la raiz (envDir) y el ejemplo va junto al .env real" },
+      { "ruta": ".oxlintrc.json", "motivo": "oxlint y su extension del editor buscan la configuracion en la raiz" }
+    ]
+  }
+}
